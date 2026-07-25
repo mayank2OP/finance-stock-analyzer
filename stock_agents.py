@@ -78,7 +78,7 @@ risk_auditor = Agent(
     goal="Challenge the quantitative signal and identify downside scenarios and evidence gaps",
     backstory="""You are an independent model-risk reviewer. Your job is to find weaknesses,
     contradictory indicators, missing data, and unjustified certainty. You do not change
-    verified calculations and you do not provide personalized financial advice.""",
+    verified calculations and you do not provide personalized financial advice for the same.""",
     llm=gemini_llm,
     verbose=False,
     allow_delegation=False,
