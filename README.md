@@ -217,4 +217,4 @@ StockPilot is an educational research project. It does not provide personalized 
 
 ## Author
 
-Built by [Mayank Rawat](https://github.com/mayank2OP).
+Built by [Mayank Rawat](https://github.com/mayank2OP),[Rishit Shrivastava](https://github.com/RishitShri).
