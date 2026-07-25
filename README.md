@@ -1,6 +1,6 @@
 <div align="center">
 
-# StockPilot API
+# StockPilot 
 
 ### Evidence-grounded stock research with reproducible signals and constrained AI review
 
