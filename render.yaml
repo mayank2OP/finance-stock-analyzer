@@ -17,4 +17,4 @@ services:
       - key: DATABASE_URL
         sync: false
       - key: CORS_ORIGINS
-        value: https://stockpilot-analyzer.vercel.app
+        value: https://frontend-1xp1sdk0g-mayank-rawats-projects-d0f398be.vercel.app

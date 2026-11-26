@@ -11,7 +11,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Render-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
 [![Tests](https://img.shields.io/badge/tests-27%20passing-1f7a5c)](#testing)
 
-[**Launch application**](https://stockpilot-analyzer.vercel.app) | [**Explore API**](https://finance-stock-analyzer.onrender.com/docs) | [**Check service health**](https://finance-stock-analyzer.onrender.com/health) | [**Frontend directory**](../frontend/README.md)
+[**Launch application**](https://frontend-1xp1sdk0g-mayank-rawats-projects-d0f398be.vercel.app) | [**Explore API**](https://finance-stock-analyzer.onrender.com/docs) | [**Check service health**](https://finance-stock-analyzer.onrender.com/health) | [**Frontend directory**](../frontend/README.md)
 
 </div>
 
@@ -171,7 +171,7 @@ GEMINI_API_KEY=your_private_key
 GEMINI_MODEL=gemini/gemini-3.5-flash-lite
 JWT_SECRET=a_unique_random_value_at_least_32_characters_long
 DATABASE_URL=your_private_neon_postgresql_connection_string
-CORS_ORIGINS=https://stockpilot-analyzer.vercel.app
+CORS_ORIGINS=https://frontend-1xp1sdk0g-mayank-rawats-projects-d0f398be.vercel.app
 ```
 
 Never commit `.env`, API keys, JWT secrets, database credentials, access tokens, or local database files.

@@ -7,10 +7,10 @@
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Vercel](https://img.shields.io/badge/Vercel-Live-black?logo=vercel)](https://stockpilot-analyzer.vercel.app)
+[![Vercel](https://img.shields.io/badge/Vercel-Live-black?logo=vercel)](https://frontend-1xp1sdk0g-mayank-rawats-projects-d0f398be.vercel.app)
 [![Responsive](https://img.shields.io/badge/UI-Responsive-155F45)](#product-experience)
 
-[**Open live application**](https://stockpilot-analyzer.vercel.app) | [**View API documentation**](https://finance-stock-analyzer.onrender.com/docs) | [**Backend directory**](../backend/README.md)
+[**Open live application**](https://frontend-1xp1sdk0g-mayank-rawats-projects-d0f398be.vercel.app) | [**View API documentation**](https://finance-stock-analyzer.onrender.com/docs) | [**Backend directory**](../backend/README.md)
 
 </div>
 
@@ -143,7 +143,7 @@ npm test
 Current production origin:
 
 ```env
-CORS_ORIGINS=https://stockpilot-analyzer.vercel.app
+CORS_ORIGINS=https://frontend-1xp1sdk0g-mayank-rawats-projects-d0f398be.vercel.app
 ```
 
 ## Security notes

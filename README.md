@@ -11,7 +11,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Neon-4169E1?logo=postgresql&logoColor=white)](https://neon.tech/)
 
-[**Launch application**](https://stockpilot-analyzer.vercel.app) | [**Explore API**](https://finance-stock-analyzer.onrender.com/docs) | [**Check service health**](https://finance-stock-analyzer.onrender.com/health)
+[**Launch application**](https://frontend-1xp1sdk0g-mayank-rawats-projects-d0f398be.vercel.app) | [**Explore API**](https://finance-stock-analyzer.onrender.com/docs) | [**Check service health**](https://finance-stock-analyzer.onrender.com/health)
 
 </div>
 
@@ -110,7 +110,7 @@ If the backend service is already deployed on Render from `mayank2OP/finance-sto
 1. Open your service in the **Render Dashboard** → **Settings** → **Build & Deploy**.
 2. Set **Root Directory** to `backend` (this lets Render find `backend/Dockerfile` and `backend/requirements.txt`).
 3. Keep **Docker** as the runtime (or use the included [`render.yaml`](render.yaml) Blueprint for a fresh setup).
-4. Verify your environment variables (`GEMINI_API_KEY`, `JWT_SECRET`, `DATABASE_URL`, `CORS_ORIGINS=https://stockpilot-analyzer.vercel.app`) and trigger a manual deploy.
+4. Verify your environment variables (`GEMINI_API_KEY`, `JWT_SECRET`, `DATABASE_URL`, `CORS_ORIGINS=https://frontend-1xp1sdk0g-mayank-rawats-projects-d0f398be.vercel.app`) and trigger a manual deploy.
 
 ### Frontend on Vercel (`frontend/`)
 
