@@ -100,11 +100,27 @@ Open `http://localhost:3000` (configured to connect to `http://127.0.0.1:8000` b
 - **Backend:** `cd backend && python -m unittest discover -s tests -v`
 - **Frontend:** `cd frontend && npm run lint && npm test`
 
-## Deployment Notes
+## Deployment
 
-Because both services now live in a single repository:
-- **Render (Backend):** Set **Root Directory** to `backend` (uses `backend/Dockerfile`).
-- **Vercel (Frontend):** Set **Root Directory** to `frontend` and configure `NEXT_PUBLIC_API_URL`.
+Because both services now live in a single monorepo:
+
+### Backend on Render (`backend/`)
+
+If the backend service is already deployed on Render from `mayank2OP/finance-stock-analyzer`:
+1. Open your service in the **Render Dashboard** → **Settings** → **Build & Deploy**.
+2. Set **Root Directory** to `backend` (this lets Render find `backend/Dockerfile` and `backend/requirements.txt`).
+3. Keep **Docker** as the runtime (or use the included [`render.yaml`](render.yaml) Blueprint for a fresh setup).
+4. Verify your environment variables (`GEMINI_API_KEY`, `JWT_SECRET`, `DATABASE_URL`, `CORS_ORIGINS=https://stockpilot-analyzer.vercel.app`) and trigger a manual deploy.
+
+### Frontend on Vercel (`frontend/`)
+
+1. Import `mayank2OP/finance-stock-analyzer` in **Vercel** (or update your existing Vercel project's Git connection).
+2. Under **Settings** → **General** → **Root Directory**, set it to `frontend`.
+3. Set the environment variable:
+   ```env
+   NEXT_PUBLIC_API_URL=https://finance-stock-analyzer.onrender.com
+   ```
+4. Deploy and ensure the Vercel domain is included in the backend's `CORS_ORIGINS`.
 
 ## Disclaimer
 

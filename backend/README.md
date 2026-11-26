@@ -11,7 +11,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Render-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
 [![Tests](https://img.shields.io/badge/tests-27%20passing-1f7a5c)](#testing)
 
-[**Launch application**](https://stockpilot-analyzer.vercel.app) | [**Explore API**](https://finance-stock-analyzer.onrender.com/docs) | [**Check service health**](https://finance-stock-analyzer.onrender.com/health) | [**Frontend repository**](https://github.com/mayank2OP/finance-stock-analyzer-frontend)
+[**Launch application**](https://stockpilot-analyzer.vercel.app) | [**Explore API**](https://finance-stock-analyzer.onrender.com/docs) | [**Check service health**](https://finance-stock-analyzer.onrender.com/health) | [**Frontend directory**](../frontend/README.md)
 
 </div>
 
@@ -145,7 +145,7 @@ The complete request and response schemas are available in the [live Swagger doc
 
 ```powershell
 git clone https://github.com/mayank2OP/finance-stock-analyzer.git
-cd finance-stock-analyzer
+cd finance-stock-analyzer/backend
 python -m venv .venv
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
 .\.venv\Scripts\Activate.ps1

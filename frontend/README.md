@@ -10,7 +10,7 @@
 [![Vercel](https://img.shields.io/badge/Vercel-Live-black?logo=vercel)](https://stockpilot-analyzer.vercel.app)
 [![Responsive](https://img.shields.io/badge/UI-Responsive-155F45)](#product-experience)
 
-[**Open live application**](https://stockpilot-analyzer.vercel.app) | [**View API documentation**](https://finance-stock-analyzer.onrender.com/docs) | [**Backend repository**](https://github.com/mayank2OP/finance-stock-analyzer)
+[**Open live application**](https://stockpilot-analyzer.vercel.app) | [**View API documentation**](https://finance-stock-analyzer.onrender.com/docs) | [**Backend directory**](../backend/README.md)
 
 </div>
 
@@ -23,7 +23,7 @@ StockPilot turns quantitative stock analysis into a clear research experience wi
 The product opens with a concise explanation of its trust model and a distraction-free authentication flow.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mayank2OP/finance-stock-analyzer/main/docs/images/stockpilot-welcome.png" alt="StockPilot welcome and sign-in screen" width="100%" />
+  <img src="../backend/docs/images/stockpilot-welcome.png" alt="StockPilot welcome and sign-in screen" width="100%" />
 </p>
 
 ### Evidence-first research workspace
@@ -31,7 +31,7 @@ The product opens with a concise explanation of its trust model and a distractio
 The dashboard keeps the primary decision easy to understand while technical metrics, calculation proof, and source information remain available for inspection.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mayank2OP/finance-stock-analyzer/main/docs/images/stockpilot-analysis.png" alt="StockPilot research workspace" width="100%" />
+  <img src="../backend/docs/images/stockpilot-analysis.png" alt="StockPilot research workspace" width="100%" />
 </p>
 
 ### Transparent backend contract
@@ -39,7 +39,7 @@ The dashboard keeps the primary decision easy to understand while technical metr
 The frontend is backed by a documented FastAPI service rather than hidden mock data. Recruiters and developers can inspect every production endpoint.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mayank2OP/finance-stock-analyzer/main/docs/images/stockpilot-api-docs.png" alt="StockPilot live API documentation" width="100%" />
+  <img src="../backend/docs/images/stockpilot-api-docs.png" alt="StockPilot live API documentation" width="100%" />
 </p>
 
 | Explainable analysis | Auditable backtests | Personal workspace | Production deployment |
@@ -52,8 +52,8 @@ Use the illustrated guides to understand the complete system or prepare for inte
 
 | Guide | Download |
 |---|---|
-| Frontend learning and interview handbook | [Open PDF](https://github.com/mayank2OP/finance-stock-analyzer/blob/main/output/pdf/stockpilot-frontend-learning-handbook.pdf) |
-| Backend learning and interview handbook | [Open PDF](https://github.com/mayank2OP/finance-stock-analyzer/blob/main/output/pdf/stockpilot-backend-learning-handbook.pdf) |
+| Frontend learning and interview handbook | [Open PDF](../backend/output/pdf/stockpilot-frontend-learning-handbook.pdf) |
+| Backend learning and interview handbook | [Open PDF](../backend/output/pdf/stockpilot-backend-learning-handbook.pdf) |
 
 ## Product experience
 
@@ -97,11 +97,11 @@ flowchart LR
 ### Prerequisites
 
 - Node.js 22.13+
-- The [StockPilot backend](https://github.com/mayank2OP/finance-stock-analyzer) running locally
+- The [StockPilot backend](../backend/README.md) running locally
 
 ```powershell
-git clone https://github.com/mayank2OP/finance-stock-analyzer-frontend.git
-cd finance-stock-analyzer-frontend
+git clone https://github.com/mayank2OP/finance-stock-analyzer.git
+cd finance-stock-analyzer/frontend
 npm install
 Copy-Item .env.example .env.local
 npm run dev
@@ -128,9 +128,9 @@ npm test
 
 ## Deploy on Vercel
 
-1. Import this GitHub repository into Vercel.
+1. Import this GitHub repository (`mayank2OP/finance-stock-analyzer`) into Vercel.
 2. Select the **Next.js** framework preset.
-3. Keep the root and output directories at their defaults.
+3. Set **Root Directory** to `frontend`.
 4. Add the production environment variable:
 
    ```env
